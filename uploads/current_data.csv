@@ -1,0 +1,13 @@
+customer_id,age,city,signup_date,last_active,plan,monthly_spend,tenure_months,churned
+C001,25,Hyderabad,2023-01-10,2026-04-20,Pro,1200,28,No
+C002,34,Bangalore,2022-11-05,2025-12-01,Basic,300,30,Yes
+C003,29,Hyderabad,2024-02-14,2026-04-28,Pro,1500,14,No
+C004,42,Chennai,2021-06-30,2023-05-10,Basic,200,46,Yes
+C005,31,,2023-08-21,2026-04-15,Premium,2500,20,No
+C006,27,Mumbai,2025-01-01,2025-02-01,Basic,0,1,Yes
+C007,38,Delhi,2022-03-11,2026-04-10,Premium,3000,37,No
+C008,45,Bangalore,2020-09-09,2022-10-10,Basic,150,48,Yes
+C009,23,Hyderabad,2025-06-01,2026-04-30,Pro,1300,10,No
+C010,36,Chennai,2023-12-12,2024-01-01,Basic,100,1,Yes
+C011,28,Mumbai,2022-07-07,2026-03-30,Pro,1400,33,No
+C012,50,Delhi,2019-05-05,2021-06-06,Basic,80,60,Yes

@@ -1,0 +1,22 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+venv/
+.venv/
+
+# Logs and data
+*.log
+data.csv
+
+# Node / frontend
+node_modules/
+.vite/
+frontend/dist/
+
+# IDE files
+.vscode/
